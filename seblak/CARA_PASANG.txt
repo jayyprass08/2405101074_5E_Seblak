@@ -1,0 +1,6 @@
+1. pgAdmin: buat database "2405101074_5E_UTS", lalu Query Tool > buka database/seblak.sql > Execute (F5).
+2. Edit config.php -> sesuaikan $password dengan password user postgres Anda.
+3. Pastikan ekstensi pdo_pgsql aktif di php.ini (extension=pdo_pgsql dan extension=pgsql), restart Apache/XAMPP.
+4. Salin folder "seblak" ke htdocs (atau jalankan: php -S localhost:8000 di dalam folder seblak).
+5. Tes koneksi: http://localhost/seblak/tesconfig.php
+6. Toko: http://localhost/seblak/index.php | Admin: admin.php (username: admin / password: admin123)
